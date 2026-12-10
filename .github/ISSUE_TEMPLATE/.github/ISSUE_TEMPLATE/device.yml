@@ -1,0 +1,24 @@
+name: Device support request
+description: Ask for support on your watch
+title: "[Device] "
+labels: ["device-request"]
+body:
+  - type: dropdown
+    id: app
+    attributes:
+      label: Watch face
+      options:
+        - Retro Pocket Otter
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Watch model
+      placeholder: e.g. Venu X1
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: Anything else? (optional)
